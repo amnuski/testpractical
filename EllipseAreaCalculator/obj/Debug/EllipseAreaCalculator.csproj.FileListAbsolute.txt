@@ -1,0 +1,19 @@
+E:\UCJ\2025\Exams\SCM Assessment 5-2\SCM Assessment 5\EllipseAreaCalculator\EllipseAreaCalculator\bin\Debug\EllipseAreaCalculator.exe.config
+E:\UCJ\2025\Exams\SCM Assessment 5-2\SCM Assessment 5\EllipseAreaCalculator\EllipseAreaCalculator\bin\Debug\EllipseAreaCalculator.exe
+E:\UCJ\2025\Exams\SCM Assessment 5-2\SCM Assessment 5\EllipseAreaCalculator\EllipseAreaCalculator\bin\Debug\EllipseAreaCalculator.pdb
+E:\UCJ\2025\Exams\SCM Assessment 5-2\SCM Assessment 5\EllipseAreaCalculator\EllipseAreaCalculator\obj\Debug\EllipseAreaCalculator.csprojResolveAssemblyReference.cache
+E:\UCJ\2025\Exams\SCM Assessment 5-2\SCM Assessment 5\EllipseAreaCalculator\EllipseAreaCalculator\obj\Debug\EllipseAreaCalculator.Form1.resources
+E:\UCJ\2025\Exams\SCM Assessment 5-2\SCM Assessment 5\EllipseAreaCalculator\EllipseAreaCalculator\obj\Debug\EllipseAreaCalculator.Properties.Resources.resources
+E:\UCJ\2025\Exams\SCM Assessment 5-2\SCM Assessment 5\EllipseAreaCalculator\EllipseAreaCalculator\obj\Debug\EllipseAreaCalculator.csproj.GenerateResource.Cache
+E:\UCJ\2025\Exams\SCM Assessment 5-2\SCM Assessment 5\EllipseAreaCalculator\EllipseAreaCalculator\obj\Debug\EllipseAreaCalculator.exe
+E:\UCJ\2025\Exams\SCM Assessment 5-2\SCM Assessment 5\EllipseAreaCalculator\EllipseAreaCalculator\obj\Debug\EllipseAreaCalculator.pdb
+C:\Users\Nuski\Downloads\Assessment 5-2\Assessment 5-2\EllipseAreaCalculator\EllipseAreaCalculator\bin\Debug\EllipseAreaCalculator.exe.config
+C:\Users\Nuski\Downloads\Assessment 5-2\Assessment 5-2\EllipseAreaCalculator\EllipseAreaCalculator\bin\Debug\EllipseAreaCalculator.exe
+C:\Users\Nuski\Downloads\Assessment 5-2\Assessment 5-2\EllipseAreaCalculator\EllipseAreaCalculator\bin\Debug\EllipseAreaCalculator.pdb
+C:\Users\Nuski\Downloads\Assessment 5-2\Assessment 5-2\EllipseAreaCalculator\EllipseAreaCalculator\obj\Debug\EllipseAreaCalculator.csproj.AssemblyReference.cache
+C:\Users\Nuski\Downloads\Assessment 5-2\Assessment 5-2\EllipseAreaCalculator\EllipseAreaCalculator\obj\Debug\EllipseAreaCalculator.Form1.resources
+C:\Users\Nuski\Downloads\Assessment 5-2\Assessment 5-2\EllipseAreaCalculator\EllipseAreaCalculator\obj\Debug\EllipseAreaCalculator.Properties.Resources.resources
+C:\Users\Nuski\Downloads\Assessment 5-2\Assessment 5-2\EllipseAreaCalculator\EllipseAreaCalculator\obj\Debug\EllipseAreaCalculator.csproj.GenerateResource.cache
+C:\Users\Nuski\Downloads\Assessment 5-2\Assessment 5-2\EllipseAreaCalculator\EllipseAreaCalculator\obj\Debug\EllipseAreaCalculator.csproj.CoreCompileInputs.cache
+C:\Users\Nuski\Downloads\Assessment 5-2\Assessment 5-2\EllipseAreaCalculator\EllipseAreaCalculator\obj\Debug\EllipseAreaCalculator.exe
+C:\Users\Nuski\Downloads\Assessment 5-2\Assessment 5-2\EllipseAreaCalculator\EllipseAreaCalculator\obj\Debug\EllipseAreaCalculator.pdb
