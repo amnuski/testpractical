@@ -1,12 +1,53 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\Nuski\\Downloads\\Assessment 5-2\\Assessment 5-2\\EllipseAreaCalculator\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{64E2D28B-73E3-42C5-899F-98CA1C0E6591}|EllipseAreaCalculator\\EllipseAreaCalculator.csproj|c:\\users\\nuski\\downloads\\assessment 5-2\\assessment 5-2\\ellipseareacalculator\\ellipseareacalculator\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64E2D28B-73E3-42C5-899F-98CA1C0E6591}|EllipseAreaCalculator\\EllipseAreaCalculator.csproj|solutionrelative:ellipseareacalculator\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64E2D28B-73E3-42C5-899F-98CA1C0E6591}|EllipseAreaCalculator\\EllipseAreaCalculator.csproj|c:\\users\\nuski\\downloads\\assessment 5-2\\assessment 5-2\\ellipseareacalculator\\ellipseareacalculator\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{64E2D28B-73E3-42C5-899F-98CA1C0E6591}|EllipseAreaCalculator\\EllipseAreaCalculator.csproj|solutionrelative:ellipseareacalculator\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Nuski\\Downloads\\Assessment 5-2\\Assessment 5-2\\EllipseAreaCalculator\\EllipseAreaCalculator\\Form1.cs",
+              "RelativeDocumentMoniker": "EllipseAreaCalculator\\Form1.cs",
+              "ToolTip": "C:\\Users\\Nuski\\Downloads\\Assessment 5-2\\Assessment 5-2\\EllipseAreaCalculator\\EllipseAreaCalculator\\Form1.cs*",
+              "RelativeToolTip": "EllipseAreaCalculator\\Form1.cs*",
+              "ViewState": "AgIAACQAAAAAAAAAAAAcwDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T11:31:09.224Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Nuski\\Downloads\\Assessment 5-2\\Assessment 5-2\\EllipseAreaCalculator\\EllipseAreaCalculator\\Form1.cs",
+              "RelativeDocumentMoniker": "EllipseAreaCalculator\\Form1.cs",
+              "ToolTip": "C:\\Users\\Nuski\\Downloads\\Assessment 5-2\\Assessment 5-2\\EllipseAreaCalculator\\EllipseAreaCalculator\\Form1.cs [Design]*",
+              "RelativeToolTip": "EllipseAreaCalculator\\Form1.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T11:31:06.755Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
