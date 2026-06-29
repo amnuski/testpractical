@@ -17,7 +17,7 @@ namespace EllipseAreaCalculator
             InitializeComponent();
         }
 
-        private void btnCalculate_Click(object sender, EventArgs e)
+                private void btnCalculate_Click(object sender, EventArgs e)
         {
             double a, b;
 
@@ -45,7 +45,46 @@ namespace EllipseAreaCalculator
             // Perform calculation
             double area = Math.PI * a * b;
             lblResult.Text = "Area: " + area.ToString("F2");
+            // Add to history
+            string record = "A=" + a + ", B= " + b + ", Area=" + area.ToString("F2");
+            history.Add(record);
+        }
+       
+        
+        // To store calculation history
+        private List<string> history = new List<string>();
+
+
+        private void isHistory_Click(object sender, EventArgs e)
+        {
+         
+
         }
 
+    
+
+        private void btnHistory_Click_1(object sender, EventArgs e)
+        {
+            hoistory.Items.Clear();
+            foreach (var item in history)
+            {
+                hoistory.Items.Add(item);
+            }
+
+        }
+
+        private void clear_Click(object sender, EventArgs e)
+        {
+            txtA.Clear();
+            txtB.Clear();
+            lblResult.Text = "";
+            hoistory.Items.Clear();
+
+        }
+
+        private void listBox1_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }

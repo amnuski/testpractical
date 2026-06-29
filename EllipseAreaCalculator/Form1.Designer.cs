@@ -35,12 +35,16 @@
             this.txtB = new System.Windows.Forms.TextBox();
             this.Area = new System.Windows.Forms.Label();
             this.lblResult = new System.Windows.Forms.Label();
+            this.button1 = new System.Windows.Forms.Button();
+            this.btnHistory = new System.Windows.Forms.Button();
+            this.clear = new System.Windows.Forms.Button();
+            this.hoistory = new System.Windows.Forms.ListBox();
             this.SuspendLayout();
             // 
             // btnCalculate
             // 
             this.btnCalculate.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnCalculate.Location = new System.Drawing.Point(143, 106);
+            this.btnCalculate.Location = new System.Drawing.Point(113, 121);
             this.btnCalculate.Name = "btnCalculate";
             this.btnCalculate.Size = new System.Drawing.Size(115, 51);
             this.btnCalculate.TabIndex = 0;
@@ -97,17 +101,61 @@
             // 
             this.lblResult.AutoSize = true;
             this.lblResult.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblResult.Location = new System.Drawing.Point(86, 190);
+            this.lblResult.Location = new System.Drawing.Point(109, 190);
             this.lblResult.Name = "lblResult";
             this.lblResult.Size = new System.Drawing.Size(43, 20);
             this.lblResult.TabIndex = 1;
             this.lblResult.Text = "Area";
             // 
+            // button1
+            // 
+            this.button1.Location = new System.Drawing.Point(0, 0);
+            this.button1.Name = "button1";
+            this.button1.Size = new System.Drawing.Size(75, 23);
+            this.button1.TabIndex = 3;
+            this.button1.Text = "button1";
+            this.button1.UseVisualStyleBackColor = true;
+            // 
+            // btnHistory
+            // 
+            this.btnHistory.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnHistory.Location = new System.Drawing.Point(234, 121);
+            this.btnHistory.Name = "btnHistory";
+            this.btnHistory.Size = new System.Drawing.Size(115, 51);
+            this.btnHistory.TabIndex = 4;
+            this.btnHistory.Text = "History";
+            this.btnHistory.UseVisualStyleBackColor = true;
+            this.btnHistory.Click += new System.EventHandler(this.btnHistory_Click_1);
+            // 
+            // clear
+            // 
+            this.clear.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.clear.Location = new System.Drawing.Point(355, 121);
+            this.clear.Name = "clear";
+            this.clear.Size = new System.Drawing.Size(115, 51);
+            this.clear.TabIndex = 5;
+            this.clear.Text = "Clear";
+            this.clear.UseVisualStyleBackColor = true;
+            this.clear.Click += new System.EventHandler(this.clear_Click);
+            // 
+            // hoistory
+            // 
+            this.hoistory.FormattingEnabled = true;
+            this.hoistory.Location = new System.Drawing.Point(272, 20);
+            this.hoistory.Name = "hoistory";
+            this.hoistory.Size = new System.Drawing.Size(222, 95);
+            this.hoistory.TabIndex = 6;
+            this.hoistory.SelectedIndexChanged += new System.EventHandler(this.listBox1_SelectedIndexChanged);
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(365, 246);
+            this.ClientSize = new System.Drawing.Size(625, 341);
+            this.Controls.Add(this.hoistory);
+            this.Controls.Add(this.clear);
+            this.Controls.Add(this.btnHistory);
+            this.Controls.Add(this.button1);
             this.Controls.Add(this.txtB);
             this.Controls.Add(this.lblResult);
             this.Controls.Add(this.Area);
@@ -131,6 +179,10 @@
         private System.Windows.Forms.TextBox txtB;
         private System.Windows.Forms.Label Area;
         private System.Windows.Forms.Label lblResult;
+        private System.Windows.Forms.Button button1;
+        private System.Windows.Forms.Button btnHistory;
+        private System.Windows.Forms.Button clear;
+        private System.Windows.Forms.ListBox hoistory;
     }
 }
 
